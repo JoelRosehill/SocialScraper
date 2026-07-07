@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+report.md
+report/
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+!gallery/alice.jpg
+!gallery/bob.png
+!gallery/charlie.jpg
+!gallery/diana.jpg
+!gallery/eve.jpg

@@ -1,0 +1,7 @@
+{
+  "alice.jpg": { "platform": "MockNet", "label": "alice.doe" },
+  "bob.png": { "platform": "Fakegram", "label": "bob.smith" },
+  "charlie.jpg": { "platform": "Facebook", "label": "charlie.wilson" },
+  "diana.jpg": { "platform": "Instagram", "label": "diana.ryder" },
+  "eve.jpg": { "platform": "TikTok", "label": "eve.storm" }
+}

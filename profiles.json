@@ -1,0 +1,7 @@
+[
+  { "platform": "MockNet",  "label": "alice.doe",  "url": "http://127.0.0.1:8000/MockNet/alice.doe" },
+  { "platform": "Fakegram", "label": "bob.smith", "url": "http://127.0.0.1:8000/Fakegram/bob.smith" },
+  { "platform": "Facebook",  "label": "charlie.wilson",  "username": "charlie.wilson",  "url": "http://127.0.0.1:8000/Facebook/charlie.wilson" },
+  { "platform": "Instagram", "label": "diana.ryder", "username": "diana.ryder", "url": "http://127.0.0.1:8000/Instagram/diana.ryder" },
+  { "platform": "TikTok",    "label": "eve.storm",    "username": "eve.storm",    "url": "http://127.0.0.1:8000/TikTok/eve.storm" }
+]
