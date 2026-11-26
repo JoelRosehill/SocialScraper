@@ -13,3 +13,10 @@ report/
 !gallery/charlie.jpg
 !gallery/diana.jpg
 !gallery/eve.jpg
+
+# Environment files, keep secrets out of git
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
